@@ -22,7 +22,7 @@ A modern mobile application built using **React Native** and **Expo**. This proj
 * **Expo**
 * **JavaScript / TypeScript**
 * **React Navigation**
-* **Expo Router** *(if used)*
+* **Expo Router**
 * **Expo SDK**
 
 ---
